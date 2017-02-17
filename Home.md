@@ -22,6 +22,18 @@ Postman collection for Google API
 
 https://www.getpostman.com/collections/7341ad011f7f687a0a13
 
+    var settings = {
+      "async": true,
+      "crossDomain": true,
+      "url": "https://sheets.googleapis.com/v4/spreadsheets/1WYQ0bi8c6OLGx9ZPgUHhGG3x7unIPz1XpODj7OrHPDE/values/%272017%27%21A4:A9?key=your-apikey",
+      "method": "GET",
+      "headers": { }
+    }
+    $.ajax(settings).done(function (response) {
+      console.log(response);
+    });
+
+
 Ionic Conference App
 
 https://github.com/driftyco/ionic-conference-app
