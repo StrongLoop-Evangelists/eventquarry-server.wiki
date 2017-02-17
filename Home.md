@@ -16,7 +16,7 @@ https://developers.google.com/sheets/api/guides/authorizing#APIKey
 
 Enable the Sheets API, and you're good to go:
 
-curl -X GET "https://sheets.googleapis.com/v4/spreadsheets/1WYQ0bi8c6OLGx9ZPgUHhGG3x7unIPz1XpODj7OrHPDE/values/'2017'!A4:A9?key=<apikey>"
+curl -X GET "https://sheets.googleapis.com/v4/spreadsheets/1WYQ0bi8c6OLGx9ZPgUHhGG3x7unIPz1XpODj7OrHPDE/values/'2017'!A4:A9?key=&lt;apikey&gt;"
 
 
 Ionic Conference App
