@@ -4,11 +4,11 @@ Welcome to the eventquarry-server wiki!
 
 ## Google Sheets API
 
-[[Google Sheets API|Google-Sheets-API]]
+See the [[Google Sheets API|Google-Sheets-API]] page.
 
 ## OpenWhisk
 
-[[OpenWhisk|OpenWhisk]]
+See the [[OpenWhisk|OpenWhisk]] page.
 
 # Client
 
