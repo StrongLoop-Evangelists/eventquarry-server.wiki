@@ -1,5 +1,6 @@
 
 https://developers.google.com/sheets/api/guides/values
+# Setup
 
 To Parse this Conferences doc:
 
@@ -11,7 +12,9 @@ You also need an API KEY:
 
 https://developers.google.com/sheets/api/guides/authorizing#APIKey
 
-Enable the Sheets API, and you're good to go:
+Enable the Sheets API, and you're good to go.
+
+# Examples
 
 `curl -X GET "https://sheets.googleapis.com/v4/spreadsheets/1WYQ0bi8c6OLGx9ZPgUHhGG3x7unIPz1XpODj7OrHPDE/values/'2017'!A4:A9?key=your-apikey;"`
 
@@ -19,7 +22,7 @@ Enable the Sheets API, and you're good to go:
 
 `https://sheets.googleapis.com/v4/spreadsheets/1WYQ0bi8c6OLGx9ZPgUHhGG3x7unIPz1XpODj7OrHPDE/values/'2017'!A:K?key={{eventquarry_key}}&majorDimension=COLUMNS`
 
-Postman collection for Google API
+# Postman collection for Google API
 
 https://www.getpostman.com/collections/7341ad011f7f687a0a13
 
