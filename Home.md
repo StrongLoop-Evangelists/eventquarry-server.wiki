@@ -5,7 +5,7 @@ Welcome to the eventquarry-server wiki!
 Google Sheets API:
 
 OpenWhisk
-
+[[OpenWhisk|OpenWhisk]]
 
 # Client
 
