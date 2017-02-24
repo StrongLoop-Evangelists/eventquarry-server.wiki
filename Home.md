@@ -5,7 +5,19 @@ Welcome to the eventquarry-server wiki!
 ## Use Cases
 
 ### Use Case 1
-"in slack /q any events in January -> triggers the slack command, which calls conversation, which triggers the appropriate openwhisk command which gets the sheet data"
+
+1. Open Slack, sign in to the 'eventquarry' team and view the 'planning' channel. 
+2. Enter '/q any events in January?'
+3. The /q command triggers the configured slack command, which calls OpenWhisk /api/slack/command,
+4. the command returns all events from the Google Sheet
+
+### Use Case 2
+
+1. Open Slack, sign in to the 'eventquarry' team and view the 'planning' channel. 
+2. Enter '/q any events in January?'
+3. The /q command triggers the configured slack command, which calls OpenWhisk /api/slack/command,
+4. The wsk command calls the Watson Conversation service to interpret the question, 
+5. Depending on the Watson Conversation result, the command gets the appropiate sheet data
 
 ## Sample App
 [[IBM Bluemix OpenWhisk Slackapp|https://github.com/IBM-Bluemix/openwhisk-slackapp]].
