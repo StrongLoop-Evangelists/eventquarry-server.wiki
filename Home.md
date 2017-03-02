@@ -21,6 +21,7 @@ Welcome to the eventquarry-server wiki!
 
 ## Sample App
 [[IBM Bluemix OpenWhisk Slackapp|https://github.com/IBM-Bluemix/openwhisk-slackapp]].
+[[Serverless APIs with OpenWhisk and APIC|http://jamesthom.as/blog/2016/04/26/serverless-apis-with-openwhisk-and-api-connect/]]
 
 ## Google Sheets API
 
