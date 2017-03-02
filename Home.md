@@ -20,8 +20,9 @@ Welcome to the eventquarry-server wiki!
 5. Depending on the Watson Conversation result, the command gets the appropiate sheet data
 
 ## Sample App
-[[IBM Bluemix OpenWhisk Slackapp|https://github.com/IBM-Bluemix/openwhisk-slackapp]].
-[[Serverless APIs with OpenWhisk and APIC|http://jamesthom.as/blog/2016/04/26/serverless-apis-with-openwhisk-and-api-connect/]]
+
+- [[IBM Bluemix OpenWhisk Slackapp|https://github.com/IBM-Bluemix/openwhisk-slackapp]]
+- [[Serverless APIs with OpenWhisk and APIC|http://jamesthom.as/blog/2016/04/26/serverless-apis-with-openwhisk-and-api-connect/]]
 
 ## Google Sheets API
 
